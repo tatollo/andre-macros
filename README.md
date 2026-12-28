@@ -2,8 +2,16 @@
 
 **Discord: [discord.gg/macrobyandre](https://discord.gg/macrobyandre)** - keys, help, new macros and giveaways.
 
-Release downloads for the PS99 macros by andre. The macros update themselves from here.
-Only the compiled programs are published here; you still need a key from the seller.
+Release downloads for the Roblox macros by andre. The macros update themselves from here.
+Only the compiled programs are published here.
 
-- **PS99 Gumball Rush** (free / premium): see the gumball-* releases.
-- **PS99 Squishy Trading** (free / premium): see the squishy-* releases.
+| Macro | Game | Free version | Paid version |
+|---|---|---|---|
+| [Sled Race](https://github.com/tatollo/andre-macros/releases/tag/sledrace-1.2.16) | Pet Simulator 99 | no key | PREMIUM or KEY: needs a key |
+| [Christmas RNG](https://github.com/tatollo/andre-macros/releases/tag/xmasrng-1.3.9) | Pet Simulator 99 | no key | PREMIUM: needs a key |
+| [Gumball Rush](https://github.com/tatollo/andre-macros/releases/tag/gumball-1.0.25) | Pet Simulator 99 | needs a free key | PREMIUM: needs a key |
+| [Squishy Trading](https://github.com/tatollo/andre-macros/releases/tag/squishy-2026-12-11) | Pet Simulator 99 | needs a free key | PREMIUM: needs a key |
+| [Tree Farm](https://github.com/tatollo/andre-macros/releases/tag/rcutree-4.1) | Rebirth Champions: Ultimate | no key | - |
+
+You log in with Discord and must be in the server to use them (only the Sled Race KEY version has no login).
+Get keys in the Discord server.
