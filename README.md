@@ -7,8 +7,8 @@ Only the compiled programs are published here.
 
 | Macro | Game | Free version | Paid version |
 |---|---|---|---|
-| [Sled Race](https://github.com/tatollo/andre-macros/releases/tag/sledrace-1.2.16) | Pet Simulator 99 | no key | PREMIUM or KEY: needs a key |
-| [Christmas RNG](https://github.com/tatollo/andre-macros/releases/tag/xmasrng-1.3.9) | Pet Simulator 99 | no key | PREMIUM: needs a key |
+| [Sled Race](https://github.com/tatollo/andre-macros/releases/tag/sledrace-1.2.23) | Pet Simulator 99 | no key | PREMIUM or KEY: needs a key |
+| [Christmas RNG](https://github.com/tatollo/andre-macros/releases/tag/xmasrng-1.3.14) | Pet Simulator 99 | no key | PREMIUM: needs a key |
 | [Gumball Rush](https://github.com/tatollo/andre-macros/releases/tag/gumball-1.0.25) | Pet Simulator 99 | needs a free key | PREMIUM: needs a key |
 | [Squishy Trading](https://github.com/tatollo/andre-macros/releases/tag/squishy-2026-12-11) | Pet Simulator 99 | needs a free key | PREMIUM: needs a key |
 | [Tree Farm](https://github.com/tatollo/andre-macros/releases/tag/rcutree-4.1) | Rebirth Champions: Ultimate | no key | - |
